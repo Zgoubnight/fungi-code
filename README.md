@@ -2,7 +2,7 @@
 
 A simple, automated, and visual online accounting application for 'The Fun Guy' to track sales, inventory, and financial performance across multiple channels.
 
-[cloudflarebutton]
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/Zgoubnight/fungi-code)
 
 FungiCount is a comprehensive, modern accounting web application designed specifically for 'The Fun Guy'. It replaces an outdated, buggy system with a robust, intuitive, and visually stunning platform built on Cloudflare's serverless architecture. The application provides a centralized hub for managing sales, inventory, and financial performance across multiple channels including a website, Amazon, and pharmacies.
 
@@ -90,7 +90,7 @@ Wrangler will handle the process of building the frontend assets, bundling the w
 
 Alternatively, you can deploy directly from your GitHub repository with a single click.
 
-[cloudflarebutton]
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/Zgoubnight/fungi-code)
 
 ## 📜 Available Scripts
 
